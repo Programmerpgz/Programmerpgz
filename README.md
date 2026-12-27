@@ -11,6 +11,15 @@
 <br>
 
 <details open>
+<summary><img src="assets/about.svg" width="94%" alt="GET /about" align="middle"></summary>
+
+I study Software Engineering at Algebra Bernays University in Croatia. My first frontend project was a university website; since then I have moved on to React apps, installable web apps with a database behind them, computer vision and a simulated robot cell.
+
+What interests me most is how the parts of a system fit together: the interface people touch, the API behind it, the data model, and the way it all gets deployed. I like backend work and architecture, and I want to be able to build the whole thing around them.
+
+</details>
+
+<details open>
 <summary><img src="assets/areas.svg" width="94%" alt="GET /areas" align="middle"></summary>
 <br>
 <div align="center">
@@ -31,7 +40,7 @@
 <div align="center">
 
 <img src="assets/p-parking.svg" width="410" alt="ParkingMonitor: camera-based parking monitoring with YOLO and FastAPI">
-<img src="assets/p-obilazak.svg" width="410" alt="Obilazak Rijeke: field-visit PWA on Supabase">
+<img src="assets/p-susret.svg" width="410" alt="Susret: app for organising get-togethers, PWA being ported to Flutter">
 <a href="https://github.com/Programmerpgz/ur3e-robot-writing-cell"><img src="assets/p-ur3e.svg" width="410" alt="UR3e robot writing cell in CoppeliaSim"></a>
 <img src="assets/p-coach.svg" width="410" alt="Coach Budget: income and hours tracking PWA">
 
@@ -53,7 +62,7 @@
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,js,html,css&perline=12" alt="react,js,html,css">
+<img src="https://skillicons.dev/icons?i=react,js,html,css,flutter,dart&perline=12" alt="react,js,html,css,flutter,dart">
 
 **Data**
 
@@ -86,18 +95,20 @@
 
 </details>
 
-<details>
+<details open>
 <summary><img src="assets/university.svg" width="94%" alt="GET /projects/university" align="middle"></summary>
+<br>
+<div align="center">
 
-| Project | About | Language |
-|---|---|---|
-| [Driving school app](https://github.com/Programmerpgz/Tehnologije-weba-2-Projekt) | React single-page app over a REST API | JavaScript |
-| [Gym reservation system](https://github.com/Programmerpgz/GymReservationSystem---TW1-PROJEKT-Blaz-Rodic) | Web technologies 1 course project | C# |
-| [Series manager](https://github.com/Programmerpgz/SeriesManager) | Software development course project | Java |
+<img src="assets/u-supit.svg" width="410" alt="University website: my first frontend project, SUPIT course">
+<a href="https://github.com/Programmerpgz/Tehnologije-weba-2-Projekt"><img src="assets/u-driving.svg" width="410" alt="Driving school app in React"></a>
+<a href="https://github.com/Programmerpgz/GymReservationSystem---TW1-PROJEKT-Blaz-Rodic"><img src="assets/u-gym.svg" width="410" alt="Gym reservation system in C#"></a>
+<a href="https://github.com/Programmerpgz/SeriesManager"><img src="assets/u-series.svg" width="410" alt="Series manager in Java"></a>
 
+</div>
 </details>
 
-<details>
+<details open>
 <summary><img src="assets/training.svg" width="94%" alt="GET /training" align="middle"></summary>
 
 - **DO188**: Introduction to Containers with Podman
@@ -107,9 +118,14 @@
 
 <details open>
 <summary><img src="assets/contact.svg" width="94%" alt="POST /contact" align="middle"></summary>
+<br>
 <div align="center">
 
-Want to talk about software, AI or a project? [Send me an email](mailto:blazrodic1@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/bla%C5%BE-rodi%C4%87-684860197).
+<img src="assets/c-hero.svg" width="100%" alt="Let us build something: internships, student work, collaboration or a question about a project. English or Croatian.">
+
+<a href="mailto:blazrodic1@gmail.com"><img src="assets/c-mail.svg" width="270" alt="Email blazrodic1@gmail.com"></a>
+<a href="https://linkedin.com/in/bla%C5%BE-rodi%C4%87-684860197"><img src="assets/c-in.svg" width="270" alt="LinkedIn profile"></a>
+<a href="https://orcid.org/0009-0003-0815-8697"><img src="assets/c-orcid.svg" width="270" alt="ORCID 0009-0003-0815-8697"></a>
 
 </div>
 </details>
