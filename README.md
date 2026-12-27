@@ -1,111 +1,115 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Blaž – Software Engineering Student"/>
+<img src="assets/hero.svg" width="100%" alt="Blaž Rodić, software engineering student from Croatia: full stack, AI, data, architecture and DevOps">
 
-<br/>
-
-![Location](https://img.shields.io/badge/📍_Croatia-🇭🇷-171796?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Backend-0A66C2?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Learning_&_Building-2ea44f?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=7c4dff&style=for-the-badge)
-
-<br/><br/>
-
-<img src="assets/terminal.svg" width="85%" alt="terminal"/>
+<a href="https://linkedin.com/in/bla%C5%BE-rodi%C4%87-684860197"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:blazrodic1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://orcid.org/0009-0003-0815-8697"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 
 </div>
 
-<br/>
+<br>
 
-## 👋 About Me
+<details open>
+<summary><img src="assets/areas.svg" width="94%" alt="GET /areas" align="middle"></summary>
+<br>
+<div align="center">
 
-Hi, I'm **Blaž**, a Computer/Software Engineering student from Croatia 🇭🇷.
-I combine a solid foundation in engineering principles with a deep interest in building **powerful, scalable software**.
+<img src="assets/a-back.svg" width="270" alt="Backend: Java, Spring Boot, FastAPI, C#">
+<img src="assets/a-front.svg" width="270" alt="Frontend and mobile: JavaScript, React, offline web apps">
+<img src="assets/a-ai.svg" width="270" alt="AI and automation: computer vision, AI agents, language models">
+<img src="assets/a-data.svg" width="270" alt="Databases: PostgreSQL, MySQL, SQLite">
+<img src="assets/a-arch.svg" width="270" alt="Architecture: system design, microservices, UML">
+<img src="assets/a-ops.svg" width="270" alt="DevOps and systems: Docker, Podman, Git, Linux">
 
-I love exploring different technology stacks and applying modern engineering practices to build **reliable, production-ready** solutions.
+</div>
+</details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:7c4dff,100:ff4081&height=3" width="100%" alt="divider"/>
+<details open>
+<summary><img src="assets/projects.svg" width="94%" alt="GET /projects" align="middle"></summary>
+<br>
+<div align="center">
 
-## 🛠️ Tech Stack & Tools
+<img src="assets/p-parking.svg" width="410" alt="ParkingMonitor: camera-based parking monitoring with YOLO and FastAPI">
+<img src="assets/p-obilazak.svg" width="410" alt="Obilazak Rijeke: field-visit PWA on Supabase">
+<a href="https://github.com/Programmerpgz/ur3e-robot-writing-cell"><img src="assets/p-ur3e.svg" width="410" alt="UR3e robot writing cell in CoppeliaSim"></a>
+<img src="assets/p-coach.svg" width="410" alt="Coach Budget: income and hours tracking PWA">
 
+</div>
+</details>
+
+<details open>
+<summary><img src="assets/stack.svg" width="94%" alt="GET /stack" align="middle"></summary>
+<br>
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,cs,cpp,asm,js,html,css&perline=7" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=java,cs,cpp,python,js,lua&perline=12" alt="java,cs,cpp,python,js,lua">
 
-**Frameworks, Databases & Tools**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=spring,postgres,mysql,docker,git,linux,windows,powershell,bash&perline=9" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=spring,dotnet,fastapi&perline=12" alt="spring,dotnet,fastapi">
 
-<br/><br/>
+**Frontend**
 
-<img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/>
-<img src="https://img.shields.io/badge/ProjectLibre-1F6FB2?style=for-the-badge" alt="ProjectLibre"/>
-<img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman"/>
+<img src="https://skillicons.dev/icons?i=react,js,html,css&perline=12" alt="react,js,html,css">
+
+**Data**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&perline=12" alt="postgres,mysql,sqlite,supabase">
+
+**DevOps and systems**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,windows,powershell,bash,azure,vercel&perline=12" alt="docker,git,github,linux,windows,powershell,bash,azure,vercel">
+
+<img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman"> <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="OpenShift"> <img src="https://img.shields.io/badge/Assembly-525252?style=for-the-badge" alt="Assembly">
+
+**Architecture and design**
+
+<img src="https://img.shields.io/badge/Microservices-6D4AC7?style=for-the-badge" alt="Microservices"> <img src="https://img.shields.io/badge/REST_APIs-0A66C2?style=for-the-badge" alt="REST APIs"> <img src="https://img.shields.io/badge/UML-4B5563?style=for-the-badge" alt="UML"> <img src="https://img.shields.io/badge/ER_modelling-4B5563?style=for-the-badge" alt="ER modelling"> <img src="https://img.shields.io/badge/Design_patterns-6D4AC7?style=for-the-badge" alt="Design patterns">
+
+**AI, geodata and robotics**
+
+<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge" alt="YOLO"> <img src="https://img.shields.io/badge/Claude_Agent_SDK-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Agent SDK"> <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"> <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet"> <img src="https://img.shields.io/badge/CoppeliaSim-1F6FB2?style=for-the-badge" alt="CoppeliaSim"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA"> <img src="https://img.shields.io/badge/ProjectLibre-1F6FB2?style=for-the-badge" alt="ProjectLibre">
 
 </div>
+</details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:7c4dff,100:ff4081&height=3" width="100%" alt="divider"/>
+<details open>
+<summary><img src="assets/education.svg" width="94%" alt="GET /education" align="middle"></summary>
+<br>
 
-## 🧠 Interests & Focus Areas
+**Software Engineering, Algebra Bernays University** (4 years, 240 ECTS)
 
-| | Area | What it means to me |
-|---|------|---------------------|
-| ⚙️ | **Backend Development** | Clean, efficient and highly maintainable server-side logic |
-| 🌐 | **Distributed Systems & Microservices** | Decoupled, resilient, fault-tolerant architectures |
-| 🏗️ | **Software Architecture** | Design patterns, OOP principles, clean code |
-| 🔌 | **REST APIs** | Secure, well-documented, scalable web services |
-| 🗄️ | **Databases** | Relational modeling, persistence, query optimization |
+<img src="assets/roadmap.svg" width="100%" alt="Semesters 1 to 4: programming, algorithms, databases, operating systems, security, DevSecOps. Semester 5, now: AI agents, DevOps and MLOps, software engineering. Ahead: LLM systems, mobile development, design patterns, thesis.">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:7c4dff,100:ff4081&height=3" width="100%" alt="divider"/>
+</details>
 
-## 📜 Certifications & Red Hat Training
+<details>
+<summary><img src="assets/university.svg" width="94%" alt="GET /projects/university" align="middle"></summary>
 
+| Project | About | Language |
+|---|---|---|
+| [Driving school app](https://github.com/Programmerpgz/Tehnologije-weba-2-Projekt) | React single-page app over a REST API | JavaScript |
+| [Gym reservation system](https://github.com/Programmerpgz/GymReservationSystem---TW1-PROJEKT-Blaz-Rodic) | Web technologies 1 course project | C# |
+| [Series manager](https://github.com/Programmerpgz/SeriesManager) | Software development course project | Java |
+
+</details>
+
+<details>
+<summary><img src="assets/training.svg" width="94%" alt="GET /training" align="middle"></summary>
+
+- **DO188**: Introduction to Containers with Podman
+- **DO180**: Red Hat OpenShift Administration I
+
+</details>
+
+<details open>
+<summary><img src="assets/contact.svg" width="94%" alt="POST /contact" align="middle"></summary>
 <div align="center">
 
-| Course | Topic |
-|:------:|:------|
-| 🎓 **DO188** | Introduction to Containers with Podman |
-| 🎓 **DO180** | Operating a Production Cluster |
+Want to talk about software, AI or a project? [Send me an email](mailto:blazrodic1@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/bla%C5%BE-rodi%C4%87-684860197).
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:7c4dff,100:ff4081&height=3" width="100%" alt="divider"/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Programmerpgz&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Programmerpgz/Programmerpgz/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Programmerpgz/Programmerpgz/output/github-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Programmerpgz/Programmerpgz/output/github-snake.svg"/>
-</picture>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:7c4dff,100:ff4081&height=3" width="100%" alt="divider"/>
-
-## 📬 Connect With Me
-
-Let's talk about backend and frontend engineering or software design!
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/blaž-rodić-684860197/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:blazrodic1@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c4dff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+</details>
